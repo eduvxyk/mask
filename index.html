@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Efeito Texto com Imagem Fixa</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      overflow-x: hidden;
+    }
+
+    .section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    /* O Segredo do Efeito */
+    .clipped-text {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 14vw;
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 0.9;
+      letter-spacing: 2px;
+      
+      /* Propriedades do Fundo */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      
+      /* FIXA A IMAGEM NA TELA ENQUANTO O TEXTO ROLA */
+      background-attachment: fixed;
+      
+      /* Aplica o corte no texto */
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Imagens de Fundo */
+    .Dirtmouth {
+      background-image: url(Screenshot_HK_Elderbug_01.webp);
+    }
+
+    .Greenpath {
+      background-image: url(Screenshot_HK_Greenpath_12.webp);
+    }
+
+    .Ancient-Basin {
+      background-image: url(Ancient_Basin_Palace_Grounds.webp);
+    }
+
+    .White-Palace {
+      background-image: url(Screenshot_HK_White_Palace_01.webp);
+    }
+
+    .description {
+      max-width: 750px;
+      margin: 25px auto;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #555555;
+    }
+
+    .btn-read-more {
+      display: inline-block;
+      padding: 10px 25px;
+      border: 1px solid #333333;
+      background: transparent;
+      color: #333333;
+      text-decoration: none;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .btn-read-more:hover {
+      background-color: #333333;
+      color: #ffffff;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <section class="section">
+    <h1 class="clipped-text Dirtmouth">Dirtmouth</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Illo doloremque inventore blanditiis autem sed dignissim tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremque, voluptate non? Dolorem vitae ipsa officia optio obcaecati vel harum, nulla assumenda? Non dicta atque ipsum officia hic, cupiditate tempore repellat iste ea dolorem, aliquid est nulla meaquam voluptatem illo!
+    </p>
+    <a href="#" class="btn-read-more">Read More</a>
+  </section>
+
+  <section class="section">
+    <h1 class="clipped-text Greenpath">Greenpath</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Illo doloremque inventore blanditiis autem sed dignissim tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremque, voluptate non? Dolorem vitae ipsa officia optio obcaecati vel harum, nulla assumenda? Non dicta atque ipsum officia hic, cupiditate tempore repellat iste ea dolorem, aliquid est nulla meaquam voluptatem illo!
+    </p>
+    <a href="#" class="btn-read-more">Read More</a>
+  </section>
+
+  <section class="section">
+    <h1 class="clipped-text Ancient-Basin">Ancient<br>Basian</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Illo doloremque inventore blanditiis autem sed dignissim tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremque, voluptate non? Dolorem vitae ipsa officia optio obcaecati vel harum, nulla assumenda? Non dicta atque ipsum officia hic, cupiditate tempore repellat iste ea dolorem, aliquid est nulla meaquam voluptatem illo!
+    </p>
+    <a href="#" class="btn-read-more">Read More</a>
+  </section>
+
+  <section class="section">
+    <h1 class="clipped-text White-Palace">White<br>Palace</h1>
+    <p class="description">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Illo doloremque inventore blanditiis autem sed dignissim tempora in suscipit. Libero repudiandae nihil obcaecati tenetur aliquam molestias esse sunt architecto eaque doloremque, voluptate non? Dolorem vitae ipsa officia optio obcaecati vel harum, nulla assumenda? Non dicta atque ipsum officia hic, cupiditate tempore repellat iste ea dolorem, aliquid est nulla meaquam voluptatem illo!
+    </p>
+    <a href="#" class="btn-read-more">Read More</a>
+  </section>
+
+</body>
+</html>
